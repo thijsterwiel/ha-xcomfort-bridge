@@ -10,7 +10,7 @@ from homeassistant.helpers.typing import ConfigType
 from .const import CONF_AUTH_KEY, CONF_IDENTIFIER, DOMAIN
 from .hub import XComfortHub
 
-PLATFORMS = [Platform.LIGHT]
+PLATFORMS = [Platform.LIGHT, Platform.COVER, Platform.SENSOR, Platform.CLIMATE]
 
 
 _LOGGER = logging.getLogger(__name__)

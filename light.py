@@ -79,9 +79,8 @@ class HASSXComfortLight(LightEntity):
             "identifiers": {(DOMAIN, self.unique_id)},
             "name": self.name,
             "manufacturer": "Eaton",
-            "model": "XXX",
+            "model": "xComfort Device",
             "sw_version": "Unknown",
-            "via_device": self.hub.hub_id,
         }
 
     @property
