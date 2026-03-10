@@ -2,26 +2,26 @@
 
 Custom integration for Eaton xComfort Bridge.
 
-## Current status
+## Status
 
-Tested and updated for newer Home Assistant versions.
+This fork has been updated for newer Home Assistant versions.
 
-Working platforms:
-- Light
-- Cover
-- Sensor
-- Climate
+Currently verified:
+- Light platform working
+
+Other platforms:
+- Cover, sensor and climate code may require additional validation depending on the installation
 
 ## Installation
 
-Install through HACS using this repository as a custom repository.
+Add this repository to HACS as a custom repository and install it as an integration.
 
 ## Configuration
 
 You need:
-- Bridge IP address
-- Auth-Key from the sticker on the Eaton xComfort Bridge
+- The IP address of your Eaton xComfort Bridge
+- The Auth-Key from the sticker on the back of the bridge
 
 ## Notes
 
-This fork modernizes an older community integration for current Home Assistant releases.
+This repository is a maintained fork of the older community integration, updated for current Home Assistant releases.
